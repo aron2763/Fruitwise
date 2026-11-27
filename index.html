@@ -34,10 +34,15 @@
         }
 
         .logo {
-            width: min(700px, 92%);
+            width: min(850px, 96%);
             height: auto;
             margin: 20px auto 10px;
             display: block;
+        }
+
+        .logo-text {
+            font-family: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
+            font-weight: 900;
         }
 
         h1,
@@ -105,7 +110,43 @@
 </head>
 <body>
     <main>
-        <img class="logo" src="./logo.png" alt="Fruitwise">
+        <svg class="logo" viewBox="0 0 1200 650" role="img" aria-label="Fruitwise">
+            <g fill="#f52c68">
+                <circle cx="680" cy="90" r="18"/>
+                <circle cx="570" cy="65" r="8"/>
+                <circle cx="620" cy="50" r="6"/>
+            </g>
+
+            <text class="logo-text" x="35" y="390"
+                font-size="260"
+                textLength="590"
+                lengthAdjust="spacingAndGlyphs"
+                fill="#f52c68"
+                letter-spacing="-8">Fruit</text>
+
+            <text class="logo-text" x="635" y="390"
+                font-size="260"
+                textLength="530"
+                lengthAdjust="spacingAndGlyphs"
+                fill="#087f8c"
+                letter-spacing="-6">Wise</text>
+
+            <path d="M300 565
+                     C430 520 570 610 730 565
+                     C850 530 980 570 1040 585"
+                fill="none"
+                stroke="#f52c68"
+                stroke-width="75"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+
+            <path d="M330 565
+                     C455 545 570 610 730 565"
+                fill="none"
+                stroke="#f52c68"
+                stroke-width="45"
+                stroke-linecap="round"/>
+        </svg>
 
         <h1>Velkommen til Fruitwise</h1>
         <p class="tagline">Frukt du kan stole på.</p>
